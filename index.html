@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THEGASMAN</title>
+
+<style>
+:root {
+    --primary: #FF6600;
+    --dark: #1a1a1a;
+    --light: #f7f7f7;
+    --card: #ffffff;
+    --text: #333;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: var(--light);
+    color: var(--text);
+}
+
+.app {
+    max-width: 430px;
+    margin: auto;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    background: var(--primary);
+    color: white;
+    padding: 50px 24px 30px;
+    border-bottom-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.welcome {
+    margin-top: 8px;
+    opacity: 0.9;
+}
+
+.balance-card {
+    background: white;
+    margin: -25px 20px 20px;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.balance-title {
+    color: #888;
+    font-size: 14px;
+}
+
+.balance {
+    font-size: 36px;
+    font-weight: bold;
+    margin-top: 8px;
+    color: var(--dark);
+}
+
+.points {
+    color: var(--primary);
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.section {
+    padding: 0 20px;
+    margin-bottom: 25px;
+}
+
+.section h3 {
+    margin-bottom: 15px;
+    color: var(--dark);
+}
+
+.quick-actions {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.action {
+    background: white;
+    border-radius: 16px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.action:hover {
+    transform: translateY(-3px);
+}
+
+.action-icon {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.promo-card {
+    background: linear-gradient(135deg, #FF6600, #FF8A33);
+    color: white;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.promo-card h4 {
+    margin-bottom: 8px;
+}
+
+.promo-btn {
+    margin-top: 15px;
+    background: white;
+    color: var(--primary);
+    border: none;
+    padding: 10px 18px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.bottom-nav {
+    margin-top: auto;
+    background: white;
+    display: flex;
+    justify-content: space-around;
+    padding: 15px 0;
+    box-shadow: 0 -3px 15px rgba(0,0,0,0.08);
+}
+
+.nav-item {
+    text-align: center;
+    color: #888;
+    font-size: 12px;
+}
+
+.nav-item.active {
+    color: var(--primary);
+    font-weight: bold;
+}
+
+.nav-icon {
+    font-size: 22px;
+    display: block;
+    margin-bottom: 4px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="app">
+
+    <div class="header">
+        <div class="logo">⛽ THEGASMAN</div>
+        <div class="welcome">Welcome back, Driver</div>
+    </div>
+
+    <div class="balance-card">
+        <div class="balance-title">Fuel Wallet Balance</div>
+        <div class="balance">$84.50</div>
+        <div class="points">⭐ 1,250 Reward Points</div>
+    </div>
+
+    <div class="section">
+        <h3>Quick Actions</h3>
+
+        <div class="quick-actions">
+
+            <div class="action">
+                <div class="action-icon">⛽</div>
+                <div>Buy Fuel</div>
+            </div>
+
+            <div class="action">
+                <div class="action-icon">📍</div>
+                <div>Find Station</div>
+            </div>
+
+            <div class="action">
+                <div class="action-icon">💳</div>
+                <div>Pay Now</div>
+            </div>
+
+            <div class="action">
+                <div class="action-icon">🎁</div>
+                <div>Rewards</div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="section">
+        <h3>Special Offer</h3>
+
+        <div class="promo-card">
+            <h4>Save 15¢ Per Gallon</h4>
+            <p>Use your THEGASMAN Rewards Card this week.</p>
+            <button class="promo-btn">Claim Offer</button>
+        </div>
+    </div>
+
+    <div class="bottom-nav">
+        <div class="nav-item active">
+            <span class="nav-icon">🏠</span>
+            Home
+        </div>
+
+        <div class="nav-item">
+            <span class="nav-icon">⛽</span>
+            Fuel
+        </div>
+
+        <div class="nav-item">
+            <span class="nav-icon">🎁</span>
+            Rewards
+        </div>
+
+        <div class="nav-item">
+            <span class="nav-icon">👤</span>
+            Profile
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
